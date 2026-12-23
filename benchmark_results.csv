@@ -1,0 +1,19 @@
+Structure,Books,Insertion_Order,Insertion_ms,Search_ms,Deletion_ms
+Unsorted Array,100,Random,0.0084,0.0071,0.0303
+AVL Tree,100,Random,0.0362,0.0058,0.0245
+Hash Table,100,Random,0.0037,0.0059,0.0013
+Unsorted Array,100,Sorted,0.0111,0.0075,0.0545
+AVL Tree,100,Sorted,0.0191,0.0028,0.0076
+Hash Table,100,Sorted,0.0021,0.002,0.0012
+Unsorted Array,1000,Random,0.4683,0.3811,7.4506
+AVL Tree,1000,Random,0.6441,0.0602,0.2632
+Hash Table,1000,Random,0.028,0.0267,0.0128
+Unsorted Array,1000,Sorted,0.2837,0.1692,1.1259
+AVL Tree,1000,Sorted,0.2174,0.0197,0.0792
+Hash Table,1000,Sorted,0.0155,0.0114,0.0073
+Unsorted Array,10000,Random,17.7119,17.8915,151.734
+AVL Tree,10000,Random,2.5205,0.353,1.5836
+Hash Table,10000,Random,0.0841,0.0768,0.0359
+Unsorted Array,10000,Sorted,15.5045,15.0635,91.0279
+AVL Tree,10000,Sorted,1.23,0.1198,0.6285
+Hash Table,10000,Sorted,0.0665,0.0515,0.0312
