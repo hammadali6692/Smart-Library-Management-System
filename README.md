@@ -11,13 +11,6 @@ The purpose of this project is to understand the practical implementation of dat
 - **AVL Tree** – Maintains balanced data for efficient operations.
 - **Hash Table** – Uses hashing and linear probing for book management.
 
-## Features
-- Add new books.
-- Search books by ID.
-- Delete book records.
-- Display all books.
-- Handle duplicate book IDs.
-- Compare data structure performance through benchmarking.
 
 ## Performance Benchmarking
 The project compares the execution time of:
@@ -44,23 +37,6 @@ Tests are performed using different dataset sizes and insertion orders. Results 
 - `06_benchmark.cpp` – Benchmark testing.
 - `benchmark_results.csv` – Benchmark results.
 - `benchmark_results_updated.csv` – Updated benchmark results.
-
-## How to Compile and Run
-
-Compile the main program:
-```bash
-g++ -std=c++17 01_main.cpp -o library
-```
-
-Run:
-```bash
-./library
-```
-
-Compile the benchmark:
-```bash
-g++ -std=c++17 06_benchmark.cpp -o benchmark
-```
 
 ## Project Type
 Semester Project – Data Structures and Algorithms (DSA)
