@@ -22,11 +22,6 @@ The project compares the execution time of:
 
 Tests are performed using different dataset sizes and insertion orders. Results are saved in CSV files for analysis.
 
-## Technologies Used
-- C++
-- C++ Standard Library
-- Data Structures and Algorithms
-- CSV for benchmark results
 
 ## Project Files
 - `01_main.cpp` – Main program and menu.
